@@ -75,7 +75,7 @@ Docker image web app
    - templates/index.html # Simple HTML form
    - Dockerfile # Docker instructions
 - Built the image with command docker build -t geoip-web .
-- Run container with command docker run -p 8080:8080 geoip-web
+- Run container with command docker run -d -p 8080:8080 geoip-web
 - Opened a browser and went to http://localhost:8080
 
 # End file
